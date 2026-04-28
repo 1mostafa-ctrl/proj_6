@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mostafa Jalal Hilal | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'space': ['"Space Grotesk"', 'sans-serif'],
+                        'mono': ['"JetBrains Mono"', '"Fira Code"', 'monospace'],
+                    },
+                    animation: {
+                        'pulse-glow': 'pulseGlow 2.5s ease-in-out infinite',
+                        'pulse-glow-strong': 'pulseGlowStrong 2s ease-in-out infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 8s ease-in-out 1s infinite',
+                        'float-slow': 'floatSlow 7s ease-in-out infinite',
+                        'drift-slow': 'drift 20s linear infinite',
+                        'drift-slow-reverse': 'driftReverse 25s linear infinite',
+                        'spin-slow': 'spinSlow 30s linear infinite',
+                        'spin-slow-reverse': 'spinSlowReverse 22s linear infinite',
+                        'spin-medium': 'spinSlow 18s linear infinite',
+                        'fadeInUp': 'fadeInUp 0.8s ease-out forwards',
+                        'orbit-1': 'orbit1 14s linear infinite',
+                        'orbit-2': 'orbit2 19s linear infinite',
+                        'orbit-3': 'orbit3 24s linear infinite',
+                        'blink': 'blink 0.9s step-end infinite',
+                        'shimmer': 'shimmer 3s ease-in-out infinite',
+                        'breathe': 'breathe 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        pulseGlow: {
+                            '0%, 100%': {
+                                filter: 'drop-shadow(0 0 5px rgba(0, 229, 255, 0.4)) drop-shadow(0 0 10px rgba(139, 92, 246, 0.3))',
+                            },
+                            '50%': {
+                                filter: 'drop-shadow(0 0 16px rgba(0, 229, 255, 0.85)) drop-shadow(0 0 28px rgba(139, 92, 246, 0.65))',
+                            },
+                        },
+                        pulseGlowStrong: {
+                            '0%, 100%': {
+                                filter: 'drop-shadow(0 0 8px rgba(0, 229, 255, 0.5)) drop-shadow(0 0 14px rgba(139, 92, 246, 0.4))',
+                            },
+                            '50%': {
+                                filter: 'drop-shadow(0 0 22px rgba(0, 229, 255, 1)) drop-shadow(0 0 36px rgba(139, 92, 246, 0.8)) drop-shadow(0 0 50px rgba(168, 85, 247, 0.5))',
+                            },
+                        },
+                        float: { '0%, 100%': { transform: 'translateY(0px) translateX(0px)' }, '25%': { transform: 'translateY(-15px) translateX(6px)' }, '50%': { transform: 'translateY(-6px) translateX(-5px)' }, '75%': { transform: 'translateY(-20px) translateX(3px)' } },
+                        floatSlow: { '0%, 100%': { transform: 'translateY(0px)' }, '33%': { transform: 'translateY(-10px)' }, '66%': { transform: 'translateY(-4px)' } },
+                        drift: { '0%': { transform: 'translateX(-15%) translateY(0%)', opacity: '0' }, '10%': { opacity: '0.6' }, '90%': { opacity: '0.6' }, '100%': { transform: 'translateX(115%) translateY(-8%)', opacity: '0' } },
+                        driftReverse: { '0%': { transform: 'translateX(115%) translateY(0%)', opacity: '0' }, '10%': { opacity: '0.5' }, '90%': { opacity: '0.5' }, '100%': { transform: 'translateX(-15%) translateY(8%)', opacity: '0' } },
+                        spinSlow: { '0%': { transform: 'rotate(0deg)' }, '100%': { transform: 'rotate(360deg)' } },
+                        spinSlowReverse: { '0%': { transform: 'rotate(360deg)' }, '100%': { transform: 'rotate(0deg)' } },
+                        orbit1: { '0%': { transform: 'rotate(0deg) translateX(70px) rotate(0deg)' }, '100%': { transform: 'rotate(360deg) translateX(70px) rotate(-360deg)' } },
+                        orbit2: { '0%': { transform: 'rotate(120deg) translateX(55px) rotate(-120deg)' }, '100%': { transform: 'rotate(480deg) translateX(55px) rotate(-480deg)' } },
+                        orbit3: { '0%': { transform: 'rotate(240deg) translateX(44px) rotate(-240deg)' }, '100%': { transform: 'rotate(600deg) translateX(44px) rotate(-600deg)' } },
+                        fadeInUp: { '0%': { opacity: '0', transform: 'translateY(30px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+                        blink: { '0%, 100%': { opacity: '1' }, '50%': { opacity: '0' } },
+                        shimmer: { '0%, 100%': { opacity: '0.5' }, '50%': { opacity: '1' } },
+                        breathe: { '0%, 100%': { transform: 'scale(1)', opacity: '0.8' }, '50%': { transform: 'scale(1.04)', opacity: '1' } },
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --space-deep: #020012;
+            --cyan-glow: #00e5ff;
+            --purple-glow: #a855f7;
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --glass-bg-hover: rgba(255, 255, 255, 0.06);
+            --glass-border-hover: rgba(255, 255, 255, 0.18);
+        }
+
+        * {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', 'Space Grotesk', sans-serif;
+            background: #020012;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .space-bg {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            background: radial-gradient(ellipse at 25% 20%, rgba(90, 30, 180, 0.18) 0%, transparent 55%), radial-gradient(ellipse at 70% 60%, rgba(20, 60, 160, 0.2) 0%, transparent 55%), radial-gradient(ellipse at 45% 80%, rgba(100, 20, 140, 0.14) 0%, transparent 50%), radial-gradient(ellipse at 15% 70%, rgba(0, 180, 220, 0.08) 0%, transparent 45%), radial-gradient(ellipse at 80% 15%, rgba(60, 20, 140, 0.16) 0%, transparent 50%), radial-gradient(circle at 50% 50%, rgba(8, 0, 42, 1) 0%, #020012 100%);
+        }
+
+        .stars-layer {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .stars-layer::before {
+            content: '';
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            border-radius: 50%;
+            background: white;
+            box-shadow: 120px 45px 0 0 rgba(255, 255, 255, 0.7), 340px 180px 0 0 rgba(255, 255, 255, 0.5), 560px 90px 0 0 rgba(200, 220, 255, 0.6), 780px 300px 0 0 rgba(255, 255, 255, 0.4), 950px 150px 0 0 rgba(180, 200, 255, 0.55), 1100px 400px 0 0 rgba(255, 255, 255, 0.45), 150px 350px 0 0 rgba(200, 210, 255, 0.5), 430px 500px 0 0 rgba(255, 255, 255, 0.35), 670px 420px 0 0 rgba(180, 190, 255, 0.5), 890px 550px 0 0 rgba(255, 255, 255, 0.4), 1050px 250px 0 0 rgba(200, 215, 255, 0.5), 50px 520px 0 0 rgba(255, 255, 255, 0.3), 280px 620px 0 0 rgba(190, 200, 255, 0.45), 600px 580px 0 0 rgba(255, 255, 255, 0.35), 820px 640px 0 0 rgba(200, 210, 255, 0.4), 100px 200px 0 0 rgba(220, 225, 255, 0.5), 500px 60px 0 0 rgba(255, 255, 255, 0.6), 720px 120px 0 0 rgba(180, 195, 255, 0.5), 920px 30px 0 0 rgba(255, 255, 255, 0.45), 380px 260px 0 0 rgba(200, 210, 255, 0.4), 55px 700px 0 0 rgba(255, 255, 255, 0.3), 460px 710px 0 0 rgba(190, 200, 255, 0.4), 750px 680px 0 0 rgba(220, 225, 255, 0.35), 1020px 720px 0 0 rgba(255, 255, 255, 0.3);
+            animation: twinkle 4s ease-in-out infinite;
+        }
+
+        @keyframes twinkle {
+
+            0%,
+            100% {
+                opacity: 0.7;
+            }
+
+            50% {
+                opacity: 1;
+            }
+        }
+
+        .light-trail {
+            position: fixed;
+            z-index: 0;
+            pointer-events: none;
+            height: 1.5px;
+            width: 300px;
+            border-radius: 50%;
+            background: linear-gradient(90deg, transparent, rgba(0, 229, 255, 0.5), rgba(139, 92, 246, 0.5), transparent);
+            filter: blur(2px);
+        }
+
+        .light-trail:nth-child(1) {
+            top: 18%;
+            animation: drift 22s linear infinite;
+        }
+
+        .light-trail:nth-child(2) {
+            top: 35%;
+            animation: drift 26s linear -7s infinite;
+            width: 380px;
+            background: linear-gradient(90deg, transparent, rgba(120, 60, 220, 0.5), rgba(0, 200, 240, 0.45), transparent);
+        }
+
+        .light-trail:nth-child(3) {
+            top: 55%;
+            animation: driftReverse 24s linear -14s infinite;
+            width: 260px;
+            background: linear-gradient(90deg, transparent, rgba(0, 210, 255, 0.45), rgba(140, 80, 240, 0.5), transparent);
+        }
+
+        .light-trail:nth-child(4) {
+            top: 72%;
+            animation: drift 28s linear -5s infinite;
+            width: 340px;
+            background: linear-gradient(90deg, transparent, rgba(100, 50, 200, 0.5), rgba(0, 190, 230, 0.4), transparent);
+        }
+
+        .radial-pulse {
+            position: fixed;
+            z-index: 0;
+            pointer-events: none;
+            border-radius: 50%;
+        }
+
+        .radial-pulse:nth-child(5) {
+            width: 600px;
+            height: 600px;
+            top: 10%;
+            left: 15%;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.12) 0%, transparent 70%);
+            animation: radialBreathe 8s ease-in-out infinite;
+        }
+
+        .radial-pulse:nth-child(6) {
+            width: 500px;
+            height: 500px;
+            top: 50%;
+            right: 10%;
+            background: radial-gradient(circle, rgba(0, 200, 240, 0.1) 0%, transparent 70%);
+            animation: radialBreathe 8s ease-in-out -4s infinite;
+        }
+
+        @keyframes radialBreathe {
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: scale(1.35);
+                opacity: 0.15;
+            }
+        }
+
+        .glass-panel {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.025);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 18px;
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+            overflow: hidden;
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(168, 85, 247, 0.45);
+            box-shadow: 0 12px 50px rgba(139, 92, 246, 0.2), 0 0 30px rgba(139, 92, 246, 0.08);
+            transform: translateY(-4px);
+        }
+
+        .glass-input {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            color: #fff;
+            transition: all 0.3s ease;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass-input:focus {
+            outline: none;
+            border-color: rgba(139, 92, 246, 0.6);
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.2), 0 0 0 3px rgba(139, 92, 246, 0.08);
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        .glass-input::placeholder {
+            color: rgba(255, 255, 255, 0.35);
+        }
+
+        .btn-glow {
+            background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 40%, #5b21b6 100%);
+            border: 1px solid rgba(168, 85, 247, 0.5);
+            color: #fff;
+            font-weight: 600;
+            border-radius: 10px;
+            padding: 12px 28px;
+            cursor: pointer;
+            transition: all 0.35s ease;
+            letter-spacing: 0.02em;
+            box-shadow: 0 4px 20px rgba(124, 58, 237, 0.3);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-glow:hover {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 40%, #6d28d9 100%);
+            box-shadow: 0 6px 30px rgba(139, 92, 246, 0.5), 0 0 60px rgba(139, 92, 246, 0.25);
+            transform: translateY(-2px);
+            border-color: rgba(168, 85, 247, 0.8);
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.75);
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            position: relative;
+            transition: color 0.3s ease;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #00e5ff, #a855f7);
+            border-radius: 2px;
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+            transform: translateX(-50%);
+        }
+
+        .nav-link:hover {
+            color: #fff;
+        }
+
+        .nav-link:hover::after {
+            width: 75%;
+        }
+
+        .social-icon-nav {
+            color: rgba(255, 255, 255, 0.6);
+            transition: all 0.3s ease;
+        }
+
+        .social-icon-nav:hover {
+            color: #a855f7;
+            filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.6));
+            transform: translateY(-2px);
+        }
+
+        .section-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            background: linear-gradient(135deg, #ffffff 0%, #d4c5f9 50%, #a0d8f0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .typing-cursor {
+            display: inline-block;
+            color: #a855f7;
+            font-weight: 300;
+            animation: blink 0.9s step-end infinite;
+            margin-left: 2px;
+        }
+
+        .hover-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(8, 0, 30, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 24px;
+            transform: translateY(105%);
+            transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            z-index: 5;
+        }
+
+        .group:hover .hover-overlay {
+            transform: translateY(0);
+        }
+
+        .pill-tab {
+            padding: 10px 24px;
+            border-radius: 9999px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 500;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.35s ease;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            letter-spacing: 0.03em;
+        }
+
+        .pill-tab.active {
+            background: linear-gradient(135deg, #7c3aed, #6d28d9);
+            border-color: rgba(168, 85, 247, 0.6);
+            color: #fff;
+            box-shadow: 0 0 24px rgba(139, 92, 246, 0.4);
+        }
+
+        .pill-tab:hover:not(.active) {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(168, 85, 247, 0.3);
+            color: #fff;
+        }
+
+        .purple-tag-box {
+            background: rgba(124, 58, 237, 0.25);
+            border: 1px solid rgba(168, 85, 247, 0.5);
+            border-radius: 10px;
+            color: #fff;
+            display: inline-block;
+            padding: 8px 20px;
+            min-height: 36px;
+        }
+
+        .iframe-preview {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 12px;
+            pointer-events: none;
+            transform: scale(0.35);
+            transform-origin: 0 0;
+            width: 286%;
+            height: 286%;
+        }
+
+        .iframe-wrapper {
+            width: 100%;
+            height: 210px;
+            overflow: hidden;
+            border-radius: 12px;
+            position: relative;
+            background: #0a0020;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        @media (min-width: 768px) {
+            .iframe-wrapper {
+                height: 230px;
+            }
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #020012;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: rgba(139, 92, 246, 0.5);
+            border-radius: 3px;
+        }
+
+        .fade-in-section {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .delay-1 {
+            animation-delay: 0.1s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.25s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.4s;
+        }
+
+        .delay-4 {
+            animation-delay: 0.55s;
+        }
+
+        .delay-5 {
+            animation-delay: 0.7s;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu {
+                display: none;
+            }
+
+            .mobile-menu.open {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(8, 0, 30, 0.96);
+                backdrop-filter: blur(20px);
+                -webkit-backdrop-filter: blur(20px);
+                border: 1px solid rgba(255, 255, 255, 0.08);
+                border-radius: 0 0 16px 16px;
+                padding: 20px;
+                gap: 14px;
+                z-index: 100;
+            }
+
+            .hover-overlay {
+                transform: translateY(0);
+                position: relative;
+                background: transparent;
+                backdrop-filter: none;
+                border: none;
+                padding: 12px 0 0 0;
+                margin-top: 8px;
+                border-top: 1px solid rgba(255, 255, 255, 0.08);
+            }
+
+            .group:hover .hover-overlay {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body class="min-h-screen text-white antialiased relative">
+    <div class="space-bg"></div>
+    <div class="stars-layer"></div>
+    <div class="light-trail"></div>
+    <div class="light-trail"></div>
+    <div class="light-trail"></div>
+    <div class="light-trail"></div>
+    <div class="radial-pulse"></div>
+    <div class="radial-pulse"></div>
+
+    <div class="relative z-10">
+        <!-- NAVIGATION -->
+        <nav
+            class="fixed top-0 left-0 right-0 z-50 glass-panel rounded-none border-t-0 border-l-0 border-r-0 border-b border-white/5 shadow-lg shadow-purple-900/5">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 flex items-center justify-between h-16 md:h-18">
+                <a href="#"
+                    class="font-space font-bold text-xl md:text-2xl tracking-tight text-white hover:text-purple-300 transition-colors duration-300">Portifolio</a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#" target="_blank" rel="noopener" class="social-icon-nav" aria-label="LinkedIn"><svg
+                            class="w-4.5 h-4.5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg></a>
+                    <a href="#" target="_blank" rel="noopener" class="social-icon-nav" aria-label="Facebook"><svg
+                            class="w-4.5 h-4.5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12S0 5.446 0 12.073c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg></a>
+                    <a href="#" target="_blank" rel="noopener" class="social-icon-nav" aria-label="Instagram"><svg
+                            class="w-4.5 h-4.5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg></a>
+                    <a href="#" target="_blank" rel="noopener" class="social-icon-nav" aria-label="GitHub"><svg
+                            class="w-4.5 h-4.5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.604-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12 24 5.37 18.63 0 12 0z" />
+                        </svg></a>
+                    <a href="#projects" onclick="switchTab('tab2', document.querySelector('[data-tab=tab2]'))"
+                        class="btn-glow text-sm px-5 py-2.5 rounded-lg whitespace-nowrap">Let's Connect</a>
+                </div>
+                <button id="menu-toggle" class="md:hidden text-white p-2 focus:outline-none" aria-label="Toggle menu">
+                    <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg"
+                        class="h-7 w-7 transition-transform duration-300" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="mobile-menu md:hidden">
+                <a href="#home" class="nav-link block py-2 text-center">Home</a>
+                <a href="#skills" class="nav-link block py-2 text-center">Skills</a>
+                <a href="#projects" class="nav-link block py-2 text-center">Projects</a>
+                <div class="flex justify-center gap-5 py-2">
+                    <a href="#" class="social-icon-nav"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg></a>
+                    <a href="#" class="social-icon-nav"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12S0 5.446 0 12.073c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg></a>
+                    <a href="#" class="social-icon-nav"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg></a>
+                    <a href="#" class="social-icon-nav"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.604-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12 24 5.37 18.63 0 12 0z" />
+                        </svg></a>
+                </div>
+                <a href="#projects" onclick="switchTab('tab2', document.querySelector('[data-tab=tab2]'))"
+                    class="btn-glow block text-center text-sm py-3 rounded-lg mt-2">Let's Connect</a>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="min-h-screen flex items-center justify-center pt-20 pb-12 px-4 sm:px-8 lg:px-10">
+            <div class="max-w-4xl mx-auto text-center fade-in-section">
+                <div class="relative inline-block mb-8 w-44 h-44 md:w-52 md:h-52 mx-auto">
+                    <div class="absolute inset-0 rounded-full border-2 border-purple-400/25 animate-spin-slow"></div>
+                    <div class="absolute inset-2 rounded-full border border-dashed border-cyan-400/20 animate-spin-slow-reverse"
+                        style="border-width:1.5px;border-style:dashed;"></div>
+                    <div class="absolute inset-0 animate-orbit-1">
+                        <div
+                            class="absolute w-2.5 h-2.5 bg-cyan-400 rounded-full top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 shadow-[0_0_12px_rgba(0,229,255,0.8)]">
+                        </div>
+                    </div>
+                    <div class="absolute inset-4 animate-orbit-2">
+                        <div
+                            class="absolute w-2 h-2 bg-purple-400 rounded-full bottom-2 right-2 shadow-[0_0_10px_rgba(168,85,247,0.8)]">
+                        </div>
+                    </div>
+                    <div class="absolute inset-6 animate-orbit-3">
+                        <div
+                            class="absolute w-1.5 h-1.5 bg-white rounded-full top-1/3 left-1 shadow-[0_0_8px_rgba(255,255,255,0.7)]">
+                        </div>
+                    </div>
+                    <div class="absolute inset-6 rounded-full border border-purple-500/15 animate-spin-medium"></div>
+                    <div class="absolute inset-10 rounded-full border-2 border-cyan-400/30 animate-pulse-glow-strong">
+                    </div>
+                    <div class="absolute inset-0 m-auto w-20 h-20 md:w-24 md:h-24 rounded-2xl rotate-45 bg-gradient-to-br from-purple-600/35 to-cyan-400/25 border-2 border-white/20 glass-panel flex items-center justify-center animate-breathe"
+                        style="backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);">
+                        <span
+                            class="text-3xl md:text-4xl font-mono font-bold text-white -rotate-45 drop-shadow-[0_0_18px_rgba(168,85,247,0.9)]">MJH</span>
+                    </div>
+                </div>
+                <div class="mb-4 fade-in-section delay-1">
+                    <span class="purple-tag-box font-mono text-sm md:text-base tracking-widest uppercase">
+                        <span id="typing-tagline"></span><span id="cursor-tagline" class="typing-cursor">|</span>
+                    </span>
+                </div>
+                <h1
+                    class="text-4xl sm:text-5xl md:text-7xl font-space font-bold mb-3 leading-tight fade-in-section delay-2 min-h-[1.1em]">
+                    <span id="typing-headline" class="section-title"></span><span id="cursor-headline"
+                        class="typing-cursor" style="display:none;">|</span>
+                </h1>
+                <p class="text-2xl sm:text-3xl md:text-4xl font-space font-bold mb-5 min-h-[1.2em]">
+                    <span id="typing-subheadline"
+                        style="background:linear-gradient(135deg,#00e5ff,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;"></span><span
+                        id="cursor-subheadline" class="typing-cursor"
+                        style="display:none;-webkit-text-fill-color:#a855f7;">|</span>
+                </p>
+                <p
+                    class="text-gray-300 text-base md:text-lg max-w-2xl mx-auto leading-relaxed fade-in-section delay-3 font-light mb-8">
+                    Hello everyone! I have 7 months of experience in Web Development.</p>
+                <div class="flex flex-wrap gap-4 justify-center fade-in-section delay-4">
+                    <a href="#projects" onclick="switchTab('tab2',document.querySelector('[data-tab=tab2]'))"
+                        class="btn-glow px-7 py-3 text-base rounded-lg">Let's Connect<svg
+                            xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12" />
+                        </svg></a>
+                    <a href="#projects" onclick="switchTab('tab1',document.querySelector('[data-tab=tab1]'))"
+                        class="glass-panel px-7 py-3 text-base rounded-lg text-white font-medium hover:bg-white/8 hover:border-purple-400/40 transition-all duration-300">View
+                        My Work</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="py-20 md:py-28 px-4 sm:px-8 lg:px-10">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16 fade-in-section">
+                    <p class="text-purple-300/70 font-mono text-sm tracking-widest uppercase mb-2">My Arsenal</p>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-space font-bold section-title">Technical Skills
+                    </h2>
+                    <div class="w-20 h-1 mx-auto mt-4 rounded-full bg-gradient-to-r from-cyan-400 to-purple-500"></div>
+                </div>
+                <div class="flex flex-wrap justify-center gap-8 md:gap-10 lg:gap-12">
+                    <div class="flex flex-col items-center fade-in-section delay-1 group animate-float">
+                        <div class="relative w-40 h-40 md:w-44 md:h-44 animate-breathe"><svg viewBox="0 0 180 180"
+                                class="w-full h-full progress-ring-glow">
+                                <defs>
+                                    <linearGradient id="sg1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#00e5ff" />
+                                        <stop offset="100%" stop-color="#a855f7" />
+                                    </linearGradient>
+                                    <filter id="sgl1">
+                                        <feGaussianBlur stdDeviation="4" />
+                                        <feMerge>
+                                            <feMergeNode in="SourceGraphic" />
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                <circle cx="90" cy="90" r="68" fill="none" stroke="rgba(255,255,255,0.05)"
+                                    stroke-width="8" />
+                                <circle cx="90" cy="90" r="68" fill="none" stroke="url(#sg1)" stroke-width="8"
+                                    stroke-linecap="round" stroke-dasharray="427.257" stroke-dashoffset="21.363"
+                                    transform="rotate(-90 90 90)" filter="url(#sgl1)" class="animate-shimmer" />
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center"><span
+                                    class="font-mono font-bold text-3xl text-white">95<span
+                                        class="text-lg text-purple-300">%</span></span></div>
+                        </div>
+                        <p class="mt-4 font-space font-semibold text-md text-gray-200">FrontEnd Development</p>
+                    </div>
+                    <div class="flex flex-col items-center fade-in-section delay-2 group animate-float-delayed">
+                        <div class="relative w-40 h-40 md:w-44 md:h-44 animate-breathe" style="animation-delay:0.4s;">
+                            <svg viewBox="0 0 180 180" class="w-full h-full progress-ring-glow">
+                                <defs>
+                                    <linearGradient id="sg2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#00e5ff" />
+                                        <stop offset="100%" stop-color="#a855f7" />
+                                    </linearGradient>
+                                    <filter id="sgl2">
+                                        <feGaussianBlur stdDeviation="4" />
+                                        <feMerge>
+                                            <feMergeNode in="SourceGraphic" />
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                <circle cx="90" cy="90" r="68" fill="none" stroke="rgba(255,255,255,0.05)"
+                                    stroke-width="8" />
+                                <circle cx="90" cy="90" r="68" fill="none" stroke="url(#sg2)" stroke-width="8"
+                                    stroke-linecap="round" stroke-dasharray="427.257" stroke-dashoffset="42.726"
+                                    transform="rotate(-90 90 90)" filter="url(#sgl2)" />
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center"><span
+                                    class="font-mono font-bold text-3xl text-white">90<span
+                                        class="text-lg text-purple-300">%</span></span></div>
+                        </div>
+                        <p class="mt-4 font-space font-semibold text-md text-gray-200">HTML5</p>
+                    </div>
+                    <div class="flex flex-col items-center fade-in-section delay-3 group animate-float-slow">
+                        <div class="relative w-40 h-40 md:w-44 md:h-44 animate-breathe" style="animation-delay:0.8s;">
+                            <svg viewBox="0 0 180 180" class="w-full h-full progress-ring-glow">
+                                <defs>
+                                    <linearGradient id="sg3" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#00e5ff" />
+                                        <stop offset="100%" stop-color="#a855f7" />
+                                    </linearGradient>
+                                    <filter id="sgl3">
+                                        <feGaussianBlur stdDeviation="4" />
+                                        <feMerge>
+                                            <feMergeNode in="SourceGraphic" />
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                <circle cx="90" cy="90" r="68" fill="none" stroke="rgba(255,255,255,0.05)"
+                                    stroke-width="8" />
+                                <circle cx="90" cy="90" r="68" fill="none" stroke="url(#sg3)" stroke-width="8"
+                                    stroke-linecap="round" stroke-dasharray="427.257" stroke-dashoffset="42.726"
+                                    transform="rotate(-90 90 90)" filter="url(#sgl3)" />
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center"><span
+                                    class="font-mono font-bold text-3xl text-white">90<span
+                                        class="text-lg text-purple-300">%</span></span></div>
+                        </div>
+                        <p class="mt-4 font-space font-semibold text-md text-gray-200">CSS3</p>
+                    </div>
+                    <div class="flex flex-col items-center fade-in-section delay-4 group animate-float"
+                        style="animation-delay:1.5s;">
+                        <div class="relative w-40 h-40 md:w-44 md:h-44 animate-breathe" style="animation-delay:1.2s;">
+                            <svg viewBox="0 0 180 180" class="w-full h-full progress-ring-glow">
+                                <defs>
+                                    <linearGradient id="sg4" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#00e5ff" />
+                                        <stop offset="100%" stop-color="#a855f7" />
+                                    </linearGradient>
+                                    <filter id="sgl4">
+                                        <feGaussianBlur stdDeviation="4" />
+                                        <feMerge>
+                                            <feMergeNode in="SourceGraphic" />
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                <circle cx="90" cy="90" r="68" fill="none" stroke="rgba(255,255,255,0.05)"
+                                    stroke-width="8" />
+                                <circle cx="90" cy="90" r="68" fill="none" stroke="url(#sg4)" stroke-width="8"
+                                    stroke-linecap="round" stroke-dasharray="427.257" stroke-dashoffset="64.089"
+                                    transform="rotate(-90 90 90)" filter="url(#sgl4)" />
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center"><span
+                                    class="font-mono font-bold text-3xl text-white">85<span
+                                        class="text-lg text-purple-300">%</span></span></div>
+                        </div>
+                        <p class="mt-4 font-space font-semibold text-md text-gray-200">JavaScript (ES6+)</p>
+                    </div>
+                    <div class="flex flex-col items-center fade-in-section delay-5 group animate-float-delayed"
+                        style="animation-delay:2s;">
+                        <div class="relative w-40 h-40 md:w-44 md:h-44 animate-breathe" style="animation-delay:1.6s;">
+                            <svg viewBox="0 0 180 180" class="w-full h-full progress-ring-glow">
+                                <defs>
+                                    <linearGradient id="sg5" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#00e5ff" />
+                                        <stop offset="100%" stop-color="#a855f7" />
+                                    </linearGradient>
+                                    <filter id="sgl5">
+                                        <feGaussianBlur stdDeviation="4" />
+                                        <feMerge>
+                                            <feMergeNode in="SourceGraphic" />
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                <circle cx="90" cy="90" r="68" fill="none" stroke="rgba(255,255,255,0.05)"
+                                    stroke-width="8" />
+                                <circle cx="90" cy="90" r="68" fill="none" stroke="url(#sg5)" stroke-width="8"
+                                    stroke-linecap="round" stroke-dasharray="427.257" stroke-dashoffset="85.451"
+                                    transform="rotate(-90 90 90)" filter="url(#sgl5)" />
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center"><span
+                                    class="font-mono font-bold text-3xl text-white">80<span
+                                        class="text-lg text-purple-300">%</span></span></div>
+                        </div>
+                        <p class="mt-4 font-space font-semibold text-md text-gray-200">React JS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="py-20 md:py-28 px-4 sm:px-8 lg:px-10">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-8 fade-in-section">
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-space font-bold section-title">My Projects</h2>
+                    <div class="w-20 h-1 mx-auto mt-4 rounded-full bg-gradient-to-r from-cyan-400 to-purple-500"></div>
+                    <p class="text-gray-400 mt-4 max-w-2xl mx-auto text-sm md:text-base leading-relaxed">My name is
+                        Mostafa, I live in Saida, I am 21 years old. These are some of my projects.</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-3 mb-10 fade-in-section delay-1">
+                    <button class="pill-tab active" data-tab="tab1" onclick="switchTab('tab1',this)">1st
+                        Section</button>
+                    <button class="pill-tab" data-tab="tab2" onclick="switchTab('tab2',this)">2nd Section</button>
+                    <button class="pill-tab" data-tab="tab3" onclick="switchTab('tab3',this)">3rd Section</button>
+                </div>
+
+                <!-- TAB 1: 6 PROJECTS -->
+                <div id="tab1" class="tab-content grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- PROJECT 1 -->
+                    <div class="glass-card p-5 md:p-6 flex flex-col group cursor-pointer relative">
+                        <div class="iframe-wrapper mb-5 group-hover:border-purple-500/30 transition-all">
+                            <iframe src="https://1mostafa-ctrl.github.io/proj_1/" class="iframe-preview" loading="lazy"
+                                sandbox="allow-scripts allow-same-origin" title="Project 1 Preview"></iframe>
+                        </div>
+                        <h3 class="text-xl font-space font-bold text-white mb-2 group-hover:text-purple-300">Project One
+                        </h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-grow">Responsive web application with modern UI
+                            design.</p>
+                        <div class="flex gap-2 mb-4"><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20">HTML5</span><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">CSS3</span>
+                        </div>
+                        <div class="hover-overlay">
+                            <h4 class="text-lg font-space font-bold text-purple-300 mb-3">Project One</h4>
+                            <p class="text-sm text-gray-300 mb-3">A responsive landing page built with semantic HTML5
+                                and modern CSS3, featuring smooth animations and mobile-first design.</p><a
+                                href="https://1mostafa-ctrl.github.io/proj_1/" target="_blank" rel="noopener"
+                                class="text-sm font-space font-semibold text-cyan-400 hover:text-cyan-300 inline-flex gap-1.5">View
+                                Live Demo <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12" />
+                                </svg></a>
+                        </div>
+                    </div>
+                    <!-- PROJECT 2 -->
+                    <div class="glass-card p-5 md:p-6 flex flex-col group cursor-pointer relative">
+                        <div class="iframe-wrapper mb-5 group-hover:border-purple-500/30 transition-all">
+                            <iframe src="https://1mostafa-ctrl.github.io/proj_2/" class="iframe-preview" loading="lazy"
+                                sandbox="allow-scripts allow-same-origin" title="Project 2 Preview"></iframe>
+                        </div>
+                        <h3 class="text-xl font-space font-bold text-white mb-2 group-hover:text-purple-300">Project Two
+                        </h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-grow">Interactive dashboard with data visualization.
+                        </p>
+                        <div class="flex gap-2 mb-4"><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20">JavaScript</span><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">CSS
+                                Grid</span></div>
+                        <div class="hover-overlay">
+                            <h4 class="text-lg font-space font-bold text-purple-300 mb-3">Project Two</h4>
+                            <p class="text-sm text-gray-300 mb-3">An interactive dashboard featuring dynamic data
+                                visualization, responsive layout, and clean UI components.</p><a
+                                href="https://1mostafa-ctrl.github.io/proj_2/" target="_blank" rel="noopener"
+                                class="text-sm font-space font-semibold text-cyan-400 hover:text-cyan-300 inline-flex gap-1.5">View
+                                Live Demo <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12" />
+                                </svg></a>
+                        </div>
+                    </div>
+                    <!-- PROJECT 3 -->
+                    <div class="glass-card p-5 md:p-6 flex flex-col group cursor-pointer relative">
+                        <div class="iframe-wrapper mb-5 group-hover:border-purple-500/30 transition-all">
+                            <iframe src="https://1mostafa-ctrl.github.io/proj_3/" class="iframe-preview" loading="lazy"
+                                sandbox="allow-scripts allow-same-origin" title="Project 3 Preview"></iframe>
+                        </div>
+                        <h3 class="text-xl font-space font-bold text-white mb-2 group-hover:text-purple-300">Project
+                            Three</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-grow">E-commerce product showcase with cart UI.</p>
+                        <div class="flex gap-2 mb-4"><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20">React</span><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">CSS</span>
+                        </div>
+                        <div class="hover-overlay">
+                            <h4 class="text-lg font-space font-bold text-purple-300 mb-3">Project Three</h4>
+                            <p class="text-sm text-gray-300 mb-3">A product showcase page with interactive cart
+                                functionality, product filtering, and responsive grid layout.</p><a
+                                href="https://1mostafa-ctrl.github.io/proj_3/" target="_blank" rel="noopener"
+                                class="text-sm font-space font-semibold text-cyan-400 hover:text-cyan-300 inline-flex gap-1.5">View
+                                Live Demo <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12" />
+                                </svg></a>
+                        </div>
+                    </div>
+                    <!-- PROJECT 4 -->
+                    <div class="glass-card p-5 md:p-6 flex flex-col group cursor-pointer relative">
+                        <div class="iframe-wrapper mb-5 group-hover:border-purple-500/30 transition-all">
+                            <iframe src="https://1mostafa-ctrl.github.io/proj_4/" class="iframe-preview" loading="lazy"
+                                sandbox="allow-scripts allow-same-origin" title="Project 4 Preview"></iframe>
+                        </div>
+                        <h3 class="text-xl font-space font-bold text-white mb-2 group-hover:text-purple-300">Project
+                            Four</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-grow">Portfolio template with smooth animations.</p>
+                        <div class="flex gap-2 mb-4"><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20">HTML/CSS</span><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">JS</span>
+                        </div>
+                        <div class="hover-overlay">
+                            <h4 class="text-lg font-space font-bold text-purple-300 mb-3">Project Four</h4>
+                            <p class="text-sm text-gray-300 mb-3">A developer portfolio template with scroll-triggered
+                                animations, dark mode, and modular component design.</p><a
+                                href="https://1mostafa-ctrl.github.io/proj_4/" target="_blank" rel="noopener"
+                                class="text-sm font-space font-semibold text-cyan-400 hover:text-cyan-300 inline-flex gap-1.5">View
+                                Live Demo <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12" />
+                                </svg></a>
+                        </div>
+                    </div>
+                    <!-- PROJECT 5 -->
+                    <div class="glass-card p-5 md:p-6 flex flex-col group cursor-pointer relative">
+                        <div class="iframe-wrapper mb-5 group-hover:border-purple-500/30 transition-all">
+                            <iframe src="https://1mostafa-ctrl.github.io/proj_5/" class="iframe-preview" loading="lazy"
+                                sandbox="allow-scripts allow-same-origin" title="Project 5 Preview"></iframe>
+                        </div>
+                        <h3 class="text-xl font-space font-bold text-white mb-2 group-hover:text-purple-300">Project
+                            Five</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-grow">Task management app with CRUD operations.</p>
+                        <div class="flex gap-2 mb-4"><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20">JavaScript</span><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">LocalStorage</span>
+                        </div>
+                        <div class="hover-overlay">
+                            <h4 class="text-lg font-space font-bold text-purple-300 mb-3">Project Five</h4>
+                            <p class="text-sm text-gray-300 mb-3">A full CRUD task management application with
+                                persistent local storage, priority filtering, and clean UI.</p><a
+                                href="https://1mostafa-ctrl.github.io/proj_5/" target="_blank" rel="noopener"
+                                class="text-sm font-space font-semibold text-cyan-400 hover:text-cyan-300 inline-flex gap-1.5">View
+                                Live Demo <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12" />
+                                </svg></a>
+                        </div>
+                    </div>
+                    <!-- PROJECT 6 -->
+                    <div
+                        class="glass-card p-5 md:p-6 flex flex-col group cursor-pointer relative ring-2 ring-purple-500/30">
+                        <div
+                            class="iframe-wrapper mb-5 group-hover:border-purple-500/30 transition-all bg-gradient-to-br from-purple-900/40 to-cyan-900/30 flex items-center justify-center">
+                            <div class="text-center p-4">
+                                <span
+                                    class="text-4xl font-mono font-bold text-purple-300 drop-shadow-[0_0_15px_rgba(168,85,247,0.6)]">MJH</span>
+                                <p class="text-xs text-gray-400 mt-2">Space Portfolio</p>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-space font-bold text-white mb-2 group-hover:text-purple-300">Space
+                            Portfolio</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-grow">This portfolio — space-themed glassmorphism
+                            design.</p>
+                        <div class="flex gap-2 mb-4"><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20">Tailwind</span><span
+                                class="text-xs font-mono px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Glassmorphism</span>
+                        </div>
+                        <div class="hover-overlay">
+                            <h4 class="text-lg font-space font-bold text-purple-300 mb-3">Space Portfolio 🚀</h4>
+                            <p class="text-sm text-gray-300 mb-3">This very portfolio! A deep space-themed developer
+                                showcase with glassmorphism effects, animated skill meters, pill-tab project sections,
+                                and a sequential typewriter intro.</p><a href="#"
+                                class="text-sm font-space font-semibold text-cyan-400 hover:text-cyan-300 inline-flex gap-1.5">You
+                                Are Here <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M3 12h18" />
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: CONTACT FORM -->
+                <div id="tab2" class="tab-content hidden max-w-2xl mx-auto">
+                    <form class="glass-panel p-6 sm:p-8 md:p-10 space-y-6"
+                        onsubmit="event.preventDefault();alert('Message sent successfully! (Demo)');">
+                        <h3 class="text-xl font-space font-bold text-white mb-2 text-center">Get In Touch</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div><input type="text" placeholder="First Name" class="glass-input w-full px-4 py-3"
+                                    required /></div>
+                            <div><input type="text" placeholder="Last Name" class="glass-input w-full px-4 py-3"
+                                    required /></div>
+                            <div><input type="email" placeholder="Email Address" class="glass-input w-full px-4 py-3"
+                                    required /></div>
+                            <div><input type="tel" placeholder="Phone No." class="glass-input w-full px-4 py-3"
+                                    required /></div>
+                        </div>
+                        <div><textarea rows="5" placeholder="Tell me about your project..."
+                                class="glass-input w-full px-4 py-3 resize-none" required></textarea></div>
+                        <div class="text-center"><button type="submit"
+                                class="btn-glow px-10 py-3.5 text-base rounded-lg">Send Message <svg
+                                    class="h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M12 19l9-7-9-7v14zM3 12h15" />
+                                </svg></button></div>
+                    </form>
+                </div>
+
+                <!-- TAB 3: CONTACT FORM + NEWSLETTER -->
+                <div id="tab3" class="tab-content hidden max-w-2xl mx-auto space-y-8">
+                    <form class="glass-panel p-6 sm:p-8 md:p-10 space-y-6"
+                        onsubmit="event.preventDefault();alert('Message sent successfully! (Demo)');">
+                        <h3 class="text-xl font-space font-bold text-white mb-2 text-center">Get In Touch</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div><input type="text" placeholder="First Name" class="glass-input w-full px-4 py-3"
+                                    required /></div>
+                            <div><input type="text" placeholder="Last Name" class="glass-input w-full px-4 py-3"
+                                    required /></div>
+                            <div><input type="email" placeholder="Email Address" class="glass-input w-full px-4 py-3"
+                                    required /></div>
+                            <div><input type="tel" placeholder="Phone No." class="glass-input w-full px-4 py-3"
+                                    required /></div>
+                        </div>
+                        <div><textarea rows="5" placeholder="Tell me about your project..."
+                                class="glass-input w-full px-4 py-3 resize-none" required></textarea></div>
+                        <div class="text-center"><button type="submit"
+                                class="btn-glow px-10 py-3.5 text-base rounded-lg">Send Message <svg
+                                    class="h-5 w-5 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M12 19l9-7-9-7v14zM3 12h15" />
+                                </svg></button></div>
+                    </form>
+                    <div
+                        class="glass-panel p-6 sm:p-8 text-center bg-gradient-to-br from-purple-600/10 to-cyan-400/10 border-purple-500/20">
+                        <h3 class="text-xl font-space font-bold text-white mb-2">See My Projects At Once</h3>
+                        <p class="text-gray-300 text-sm mb-4">Subscribe to receive my full portfolio PDF and project
+                            updates directly to your inbox.</p>
+                        <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto"
+                            onsubmit="event.preventDefault();alert('Subscribed successfully! (Demo)');">
+                            <input type="email" placeholder="Your email address" class="glass-input flex-grow px-4 py-3"
+                                required />
+                            <button type="submit"
+                                class="btn-glow px-6 py-3 text-sm rounded-lg whitespace-nowrap">Subscribe Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="py-8 px-4 sm:px-8 lg:px-10 border-t border-white/5">
+            <div
+                class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+                <p class="font-space tracking-wide">&copy; 2026 <span class="text-white/80">Mostafa Jalal Hilal</span>.
+                    All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="social-icon-nav"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg></a>
+                    <a href="#" class="social-icon-nav"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12S0 5.446 0 12.073c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg></a>
+                    <a href="#" class="social-icon-nav"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg></a>
+                    <a href="#" class="social-icon-nav"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.604-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12 24 5.37 18.63 0 12 0z" />
+                        </svg></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const typewriterQueue = [
+            { el: document.getElementById('typing-tagline'), cursor: document.getElementById('cursor-tagline'), text: 'Welcome All In My Portifolio', delay: 50 },
+            { el: document.getElementById('typing-headline'), cursor: document.getElementById('cursor-headline'), text: "Hi! I'm Mostafa Jalal Hilal", delay: 55 },
+            { el: document.getElementById('typing-subheadline'), cursor: document.getElementById('cursor-subheadline'), text: 'React JS', delay: 70 },
+        ];
+        let currentQueueIndex = 0, charIndex = 0, typingStarted = false;
+        function hideAllCursors() { typewriterQueue.forEach(q => { q.cursor.style.display = 'none'; }); }
+        function typeCurrentText() {
+            if (currentQueueIndex >= typewriterQueue.length) return;
+            const queueItem = typewriterQueue[currentQueueIndex];
+            queueItem.cursor.style.display = 'inline-block';
+            queueItem.cursor.style.animation = 'none';
+            if (charIndex < queueItem.text.length) {
+                queueItem.el.innerHTML = queueItem.text.substring(0, charIndex + 1);
+                charIndex++;
+                setTimeout(typeCurrentText, queueItem.delay + Math.random() * 40);
+            } else {
+                queueItem.cursor.style.animation = 'blink 0.9s step-end infinite';
+                currentQueueIndex++;
+                charIndex = 0;
+                if (currentQueueIndex < typewriterQueue.length) {
+                    setTimeout(() => { queueItem.cursor.style.display = 'none'; queueItem.cursor.style.animation = 'none'; typeCurrentText(); }, 600);
+                }
+            }
+        }
+        function startTyping() { if (typingStarted) return; typingStarted = true; hideAllCursors(); typewriterQueue.forEach(q => { q.el.innerHTML = ''; }); typeCurrentText(); }
+        const heroSection = document.getElementById('home');
+        const heroObserver = new IntersectionObserver((entries) => { if (entries[0].isIntersecting) { startTyping(); heroObserver.unobserve(entries[0].target); } }, { threshold: 0.25 });
+        heroObserver.observe(heroSection);
+        setTimeout(() => { if (!typingStarted) startTyping(); }, 1000);
+
+        function switchTab(tabId, btn) {
+            document.querySelectorAll('.tab-content').forEach(tc => tc.classList.add('hidden'));
+            document.getElementById(tabId).classList.remove('hidden');
+            document.querySelectorAll('.pill-tab').forEach(p => p.classList.remove('active'));
+            btn.classList.add('active');
+        }
+
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        menuToggle.addEventListener('click', () => { mobileMenu.classList.toggle('open'); menuIcon.style.transform = mobileMenu.classList.contains('open') ? 'rotate(90deg)' : 'rotate(0deg)'; });
+        mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { mobileMenu.classList.remove('open'); menuIcon.style.transform = 'rotate(0deg)'; }));
+        document.addEventListener('click', (e) => { if (!menuToggle.contains(e.target) && !mobileMenu.contains(e.target)) { mobileMenu.classList.remove('open'); menuIcon.style.transform = 'rotate(0deg)'; } });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href'); if (href === '#') return;
+            e.preventDefault(); const target = document.querySelector(href);
+            if (target) window.scrollTo({ top: target.getBoundingClientRect().top + window.pageYOffset - 70, behavior: 'smooth' });
+        }));
+
+        const fadeObserver = new IntersectionObserver((entries) => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.style.opacity = '1'; entry.target.style.transform = 'translateY(0)'; fadeObserver.unobserve(entry.target); } }), { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+        document.querySelectorAll('.fade-in-section').forEach(el => fadeObserver.observe(el));
+
+        document.addEventListener('mousemove', (e) => {
+            const x = (e.clientX / window.innerWidth - 0.5) * 24;
+            const y = (e.clientY / window.innerHeight - 0.5) * 24;
+            const pulses = document.querySelectorAll('.radial-pulse');
+            if (pulses[0]) pulses[0].style.transform = `translate(${x * 0.6}px, ${y * 0.6}px)`;
+            if (pulses[1]) pulses[1].style.transform = `translate(${-x * 0.4}px, ${-y * 0.4}px)`;
+        });
+    </script>
+</body>
+
+</html>
